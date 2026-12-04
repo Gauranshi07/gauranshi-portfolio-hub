@@ -1286,58 +1286,103 @@ h2{
     width: 100%;
     min-height: 100vh;
 }
-.projectcard{
+.project-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin: 10px;
+}
+.projectcard {
     width: 350px;
-    min-height: 320px;
-    padding: 15px;
+    height: 400px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     border: 2px solid rgba(255,255,255,.05);
     background: linear-gradient(135deg,rgba(255,255,255,.05), rgba(255,255,255,.015));
     color: whitesmoke;
-    margin-top: 25px;
     border-radius: 25px;
     box-shadow: 0 0 35px rgba(10, 9, 10, 0.35);
     cursor: pointer;
     transition: all 0.5s ease;
-}
-.projectcard p{
-    width: 300px;
-    word-spacing: normal;
-    letter-spacing: 1px;
-    line-height: 1.2;
-    text-align: left;
-}
-.projectcard img{
-    text-align: center;
-    margin: 12px 0px 0px 18px;
-    width: 240px;
-    height: 130px;
-    border:1px solid rgba(255,255,255,.12);
-    border-radius: 10px;
-    transition: all 0.3s ease;
-}
-.projectcard .tech{
-    background: none;
-    border: none;
-    color: white;
-    margin-top: 8px;
-    font-size: 17px;
-}
-.projectcard .live{
-    border: 1.5px solid #ca3f6d;
-    width: 130px;
-    height: 35px;
-    border-radius: 20px;
-    margin: 10px 7px 0px 7px;
-    font-size: 17px;
-    background: none;
-    color: white;
-    text-align: center;
 }
 .projectcard h2{
     font-family: Poppins;
     font-size: 23px;
     text-transform: capitalize;
     color: whitesmoke;
+    width: 100%;
+    height: 58px;
+    min-height: 58px;
+    margin: 8px 0 0 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.projectcard p{
+    word-spacing: normal;
+    letter-spacing: 1px;
+    width: 100%;
+    height: 78px;
+    min-height: 78px;
+    margin: 5px 0;
+    line-height: 1.3;
+    text-align: left;
+    padding: 0 10px;
+}
+.projectcard img{
+    text-align: center;
+    margin: 12px 0px;
+    width: 240px;
+    height: 120px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius: 10px;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+.projectcard .tech-stack{
+    width: 100%;
+    height: 30px;
+    min-height: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    gap: 4px 15px;
+    margin: 5px 0 0 5px;
+}
+.projectcard .tech{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 17px;
+}
+.projectcard .project-links {
+    width: 100%;
+    min-height: 18px;
+    margin-top: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.projectcard .live{
+    border: 1.5px solid #ca3f6d;
+    width: 130px;
+    height: 35px;
+    border-radius: 20px;
+    margin: 0;
+    flex-shrink: 0;
+    font-size: 17px;
+    background: none;
+    color: white;
+    text-align: center;
 }
 .projectcard .tech i{
     font-size: 9px;
@@ -1357,13 +1402,6 @@ h2{
 }
 .projectcard:hover img{
     transform: scale(1.05);
-}
-.tech-stack{
-    display: flex;
-    flex-direction: row;
-    gap: 15px;
-    justify-content: center;
-    flex-wrap: nowrap;
 }
 
 #certificates{
