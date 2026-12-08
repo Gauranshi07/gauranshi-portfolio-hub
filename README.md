@@ -1,8 +1,8 @@
 # ✨ Gauranshi Varshney | Developer Portfolio
 
-\<p align="center">   A responsive developer portfolio showcasing my projects, technical skills, achievements, and development journey. \</p>
+\<p align="center">   \<a href="[https://gauranshi-portfolio-gxmi.onrender.com/](https://gauranshi-portfolio-gxmi.onrender.com/)">🌐 Live Portfolio\</a> |   \<a href="[https://github.com/Gauranshi07](https://github.com/Gauranshi07)">GitHub\</a> |   \<a href="[https://www.linkedin.com/in/gauranshivarshney](https://www.linkedin.com/in/gauranshivarshney)">LinkedIn\</a> \</p>
 
-\<p align="center">   \<a href="[https://gauranshi-portfolio-gxmi.onrender.com/](https://gauranshi-portfolio-gxmi.onrender.com/)">Live Portfolio\</a> ·   \<a href="[https://github.com/Gauranshi07](https://github.com/Gauranshi07)">GitHub\</a> ·   \<a href="[https://www.linkedin.com/in/gauranshivarshney](https://www.linkedin.com/in/gauranshivarshney)">LinkedIn\</a> \</p>
+A responsive developer portfolio showcasing my projects, technical skills, achievements, and development journey.
 
 ---
 
@@ -10,20 +10,17 @@
 
 This repository contains my personal developer portfolio, designed to present my technical skills, projects, certifications, and professional journey in one place.
 
-The website features a clean, responsive interface with interactive elements and dedicated sections for exploring my work and connecting with me.
-
 ## 🚀 Features
 
-- **Introduction:** A landing section with a brief professional introduction.
-- **About Me:** Background, interests, and development journey.
-- **Journey:** Academic and professional milestones.
-- **Technical Skills:** Programming languages, frontend technologies, databases, tools, and core CS concepts.
-- **Projects:** Selected projects with descriptions and relevant links.
-- **Achievements & Certifications:** Highlights of certifications and accomplishments.
-- **Resume:** Downloadable resume.
-- **Contact:** Contact information and an interactive contact form.
-- **Responsive Design:** Adaptable layout for different screen sizes.
-- **Interactive UI:** Smooth navigation and dynamic interface elements.
+- Introduction and About Me section
+- Academic and professional journey timeline
+- Technical skills showcase
+- Project gallery with project links
+- Achievements and certifications
+- Downloadable resume
+- Contact section and interactive contact form
+- Responsive design for different screen sizes
+- Interactive UI elements and sliders
 
 ## 🛠️ Tech Stack
 
@@ -39,66 +36,64 @@ The website features a clean, responsive interface with interactive elements and
 
 ## 📸 Screenshots
 
-### Homepage
+### 🏠 Homepage
 
 
 
-### About Me
+### 👩‍💻 About Me
 
 
 
-### Development Journey
+### 📅 Development Journey
 
 
 
-### Technical Skills
+### 💡 Technical Skills
 
 
 
-### Projects
+### 🚀 Projects
 
 
 
-### Achievements & Certifications
+### 🏆 Achievements & Certifications
 
 
 
-### Contact
+### 📬 Contact
 
 
+
+---
 
 ## 💻 Getting Started
 
-To run this project locally:
+Clone the repository:
 
-1. Clone the repository:
+```bash
+git clone https://github.com/Gauranshi07/gauranshi-portfolio-hub.git
+```
 
-   ```bash
-   git clone https://github.com/Gauranshi07/gauranshi-portfolio-hub.git
-   ```
+Navigate to the project directory:
 
-2. Navigate to the project directory:
+```bash
+cd gauranshi-portfolio-hub
+```
 
-   ```bash
-   cd gauranshi-portfolio-hub
-   ```
-
-3. Open `index.html` in your browser, or run the project using the VS Code Live Server extension.
+Open `index.html` in your browser or use the VS Code Live Server extension.
 
 ## 🌐 Live Deployment
 
-The portfolio is deployed on Render.
+[**Visit My Live Portfolio**](https://gauranshi-portfolio-gxmi.onrender.com/)
 
-**Live Website:** [https://gauranshi-portfolio-gxmi.onrender.com/](https://gauranshi-portfolio-gxmi.onrender.com/)
+Deployed using Render.
 
 ## 📬 Connect With Me
 
-- **GitHub:** [https://github.com/Gauranshi07](https://github.com/Gauranshi07)
-- **LinkedIn:** [https://www.linkedin.com/in/gauranshivarshney](https://www.linkedin.com/in/gauranshivarshney)
+- **GitHub:** [Gauranshi07](https://github.com/Gauranshi07)
+- **LinkedIn:** [Gauranshi Varshney](https://www.linkedin.com/in/gauranshivarshney)
 - **Email:** [gauranshiv.0722@gmail.com](mailto\:gauranshiv.0722@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, feel free to explore the repository!
-\</p>
+⭐ Feel free to explore the repository!
